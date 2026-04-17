@@ -1,0 +1,10 @@
+{
+  "name": "eo-img-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "edge-functions dev",
+    "build": "echo 'No build step needed'"
+  },
+  "dependencies": {}
+}

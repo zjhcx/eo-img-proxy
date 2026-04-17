@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Proxy</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0d1117; color: #c9d1d9;
+      display: flex; justify-content: center; align-items: center;
+      min-height: 100vh; padding: 2rem;
+    }
+    .card {
+      background: #161b22; border: 1px solid #30363d; border-radius: 12px;
+      padding: 2.5rem; max-width: 600px; width: 100%;
+    }
+    h1 { color: #58a6ff; margin-bottom: 1.5rem; font-size: 1.5rem; }
+    .route { margin-bottom: 1.2rem; }
+    .route code {
+      display: block; background: #0d1117; border: 1px solid #30363d;
+      border-radius: 6px; padding: 0.6rem 1rem; font-size: 0.9rem;
+      color: #7ee787; word-break: break-all; margin-bottom: 0.3rem;
+    }
+    .route p { color: #8b949e; font-size: 0.85rem; padding-left: 0.2rem; }
+    .divider { border-top: 1px solid #30363d; margin: 1.5rem 0; }
+    .preview { text-align: center; }
+    .preview h2 { color: #58a6ff; margin-bottom: 1rem; font-size: 1.1rem; }
+    .preview img {
+      max-width: 120px; border-radius: 50%; border: 2px solid #30363d;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Image Proxy</h1>
+    <div class="route">
+      <code>/gha/{username}</code>
+      <p>GitHub user avatar</p>
+    </div>
+    <div class="route">
+      <code>/gh/{user}/{repo}(@{vision})/{file}</code>
+      <p>GitHub raw file proxy (default branch: main)</p>
+    </div>
+    <div class="divider"></div>
+    <div class="preview">
+      <h2>Example</h2>
+      <img src="/gha/torvalds" alt="torvalds avatar" />
+    </div>
+  </div>
+</body>
+</html>
